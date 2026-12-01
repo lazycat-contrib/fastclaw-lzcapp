@@ -60,8 +60,8 @@ application:
             autoSubmit: false
 services:
   fastclaw:
-    # upstream: birdxs/fastclaw:v1.5.1
-    image: docker.1ms.run/birdxs/fastclaw:v1.5.1
+    # upstream: birdxs/fastclaw:v1.7.5
+    image: docker.1ms.run/birdxs/fastclaw:v1.7.5
     environment:
       - TZ=Asia/Shanghai
       - FASTCLAW_HOME=/data/.fastclaw
